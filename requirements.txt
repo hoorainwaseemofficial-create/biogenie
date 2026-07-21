@@ -1,0 +1,6 @@
+streamlit
+biopython
+requests
+pinecone
+groq
+python-dotenv
